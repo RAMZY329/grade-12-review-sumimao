@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Philippine Politics Governance Quiz - Sumimao NHS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-header">
+            <h1>Philippine Politics Governance Quiz</h1>
+            <h3>Sumimao NHS</h3>
+            <div class="score-display">
+                <span>Score: </span>
+                <span id="score">0</span>
+            </div>
+            <div class="question-counter">
+                <span>Question </span>
+                <span id="current-question">1</span>
+                <span> of </span>
+                <span id="total-questions">56</span>
+            </div>
+        </div>
+
+        <div class="quiz-container" id="quiz-container">
+            <div class="question-section">
+                <h2 id="question-text">Loading question...</h2>
+                <div class="options-container" id="options-container">
+                    <!-- Options will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <div class="quiz-footer">
+            <button id="start-btn" class="btn start-btn">Start Quiz</button>
+            <button id="next-btn" class="btn next-btn" style="display: none;">Next Question</button>
+            <button id="restart-btn" class="btn restart-btn" style="display: none;">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
